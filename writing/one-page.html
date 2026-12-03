@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>六级作文 · 一页纸</title>
+<style>
+  :root{--bg:#fbf9f4;--fg:#1d1d1f;--muted:#8a8578;--card:#fff;--line:#e6e0d4;--accent:#c0392b;--hl:#fff2b8;--hl2:#e8f4d9}
+  @media (prefers-color-scheme: dark){:root{--bg:#14140f;--fg:#e8e4da;--muted:#8f897c;--card:#1e1e18;--line:#33322a;--hl:#4a3f16;--hl2:#1f3a26}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.85;font-size:16px}
+  main{max-width:700px;margin:0 auto;padding:40px 20px 90px}
+  h1{font-size:25px;margin:0 0 6px;letter-spacing:-.3px}
+  .sub{color:var(--muted);font-size:13.5px;margin:0 0 6px}
+  h2{font-size:13px;letter-spacing:.1em;color:var(--accent);margin:38px 0 14px;font-weight:700}
+  h2::after{content:"";display:block;height:1px;background:var(--line);margin-top:10px}
+  .lead{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:12px 16px;font-size:14px;line-height:1.8;margin:18px 0 0}
+  ol.steps{padding:0;margin:0;list-style:none;counter-reset:s}
+  ol.steps li{position:relative;padding:14px 0 14px 40px;border-bottom:1px dashed var(--line);font-size:15px}
+  ol.steps li:last-child{border-bottom:0}
+  ol.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:13px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:12.5px;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .en{font-family:Georgia,"Times New Roman",serif;font-size:16.5px;line-height:1.95}
+  .tpl{background:var(--hl);border-radius:3px;padding:1px 3px}
+  .fill{background:var(--hl2);border-radius:3px;padding:1px 3px;border-bottom:1px dashed rgba(0,0,0,.15)}
+  .essay{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0 8px}
+  .essay p{margin:0 0 1em}
+  .essay p:last-child{margin-bottom:0}
+  .legend{font-size:12px;color:var(--muted);margin:0 0 18px}
+  .legend span{display:inline-block;margin-right:14px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:1px}
+  dl.grid{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;margin:0;font-size:14.5px}
+  dl.grid dt{color:var(--muted);text-decoration:line-through}
+  dl.grid dd{margin:0;font-weight:600}
+  dl.grid dd::before{content:"→ ";color:var(--accent);font-weight:400}
+  ul.plain{padding-left:20px;margin:0;font-size:14.5px}
+  ul.plain li{margin-bottom:8px}
+  .check{list-style:none;padding:0;margin:0;font-size:14.5px}
+  .check li{padding:9px 0 9px 30px;position:relative;border-bottom:1px dashed var(--line)}
+  .check li:last-child{border-bottom:0}
+  .check li::before{content:"";position:absolute;left:2px;top:14px;width:14px;height:14px;border:1.5px solid var(--muted);border-radius:3px}
+  .warn{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:14.5px}
+  footer{margin-top:40px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;line-height:1.8}
+  @media print{
+    body{background:#fff;color:#000}
+    main{padding:0;max-width:none}
+    .tpl{background:#ffe9a8}
+    .fill{background:#dff0d8}
+    footer{display:none}
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>六级作文 · 一页纸</h1>
+  <p class="sub">只背这一份 · 30 分钟 · 150–200 词</p>
+
+  <p class="lead">近 6 次考试的作文题<b>全部是“给一句英文引语，让你评论”</b>——不是图表，不是应用文，也不是漫画。所以只需一套结构：<b>抄题 → 亮观点 → 三个论点 → 收口</b>。</p>
+
+  <h2>一、三段公式</h2>
+  <ol class="steps">
+    <li><b>第一段 3 句</b>：原句照抄（题目明确要求 copy the sentence）→ In my view, this statement is well-grounded, and it is of great necessity for college students to ______.<br>→ Reasons and concrete evidence to support my viewpoint are as follows.</li>
+    <li><b>第二段 3 论点</b>：In the first place, there is no doubt that ______.（写简单句，保证语法对）<br>Moreover, no one can deny that ______. As an old saying goes, where there is ______, there is ______.<br>Last but not least, I firmly believe that ______. The more ______ we ______, the more ______ we will become.</li>
+    <li><b>第三段 2 句</b>：In conclusion, ______.<br>If we spare no efforts to ______, the future of ______ will be both hopeful and rosy.</li>
+  </ol>
+
+  <h2>二、照着模板写的一篇（180 词）</h2>
+  <p class="legend"><span><i style="background:var(--hl)"></i>模板句，背下来</span><span><i style="background:var(--hl2)"></i>要换的主题词</span></p>
+  <div class="essay en">
+    <p><span class="fill">“Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence.”</span> <span class="tpl">In my view, this statement is well-grounded, and it is of great necessity for college students to</span> <span class="fill">learn traditional culture well</span>. <span class="tpl">Reasons and concrete evidence to support my viewpoint are as follows.</span></p>
+    <p><span class="tpl">In the first place, there is no doubt that</span> <span class="fill">traditional culture gives us a sense of identity</span>. <span class="fill">When we understand where we come from, we are less likely to feel lost in a fast-changing world.</span> <span class="tpl">Moreover, no one can deny that</span> <span class="fill">it helps us communicate with foreigners</span>. <span class="tpl">As an old saying goes, where there is</span> <span class="fill">a cultural root</span>, <span class="tpl">there is</span> <span class="fill">confidence</span>. <span class="tpl">Last but not least, I firmly believe that</span> <span class="fill">culture is a bridge rather than a barrier</span>. <span class="tpl">The more</span> <span class="fill">we share our heritage</span>, <span class="tpl">the more</span> <span class="fill">respect we will earn</span>.</p>
+    <p><span class="tpl">In conclusion,</span> <span class="fill">learning traditional Chinese culture is by no means outdated work</span>. <span class="tpl">If we spare no efforts to</span> <span class="fill">pass it on to the next generation</span>, <span class="tpl">the future of</span> <span class="fill">our culture</span> <span class="tpl">will be both hopeful and rosy.</span></p>
+  </div>
+
+  <h2>三、五个加分句式</h2>
+  <dl class="grid">
+    <dt>提建议</dt><dd>Only by taking initiative can college students ______.</dd>
+    <dt>强调原因</dt><dd>It is ______ that plays a decisive role in ______.</dd>
+    <dt>递进</dt><dd>Not only does ______, but it also ______.</dd>
+    <dt>让步</dt><dd>Although ______, ______ is by no means ______.</dd>
+    <dt>升华收尾</dt><dd>What matters most is not ______ but ______.</dd>
+  </dl>
+
+  <h2>四、词汇升级（写作时把左边换掉）</h2>
+  <dl class="grid">
+    <dt>important</dt><dd>vital / crucial / indispensable</dd>
+    <dt>many people</dt><dd>a growing number of people</dd>
+    <dt>I think</dt><dd>I hold the view that / I am convinced that</dd>
+    <dt>good</dt><dd>beneficial / rewarding</dd>
+    <dt>bad</dt><dd>detrimental / counterproductive</dd>
+    <dt>get</dt><dd>obtain / acquire</dd>
+    <dt>help</dt><dd>contribute to / facilitate</dd>
+    <dt>very</dt><dd>exceedingly / remarkably</dd>
+    <dt>because of</dt><dd>owing to / on account of</dd>
+    <dt>in modern society</dt><dd>in the contemporary world</dd>
+  </dl>
+
+  <h2>五、交卷前 60 秒自检</h2>
+  <ul class="check">
+    <li>引语抄了吗？（不抄直接扣分）</li>
+    <li>三段都在吗？每段第一句是不是主题句？</li>
+    <li>主谓一致、单复数、时态，逐个扫一遍（扣分主要在这里）</li>
+    <li>字数 150–200，超过 200 立刻删形容词</li>
+    <li>同一个词用了三次以上？换一个</li>
+  </ul>
+
+  <h2>六、三条不能犯的错</h2>
+  <div class="warn">
+    1. 不要用 <b>I think</b> 开头，太口语，换成 In my view / From my perspective。<br>
+    2. 不要堆长难句又不确定语法——<b>一个错句的扣分，大于三个高级词的加分</b>。<br>
+    3. 不要背了模板却空着主题词——每段至少两处扣住题目主题词。
+  </div>
+
+  <footer>
+    模板整理自本人复习笔记，范文为示例写法，可套用到任意引语型题目。<br>
+    建议在浏览器里「打印 → 存为 PDF」，或直接加到手机主屏幕随时看。
+  </footer>
+</main>
+</body>
+</html>

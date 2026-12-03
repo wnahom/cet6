@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Children's use of social media</title>
+<style>
+  :root{
+    --bg:#fbf9f4; --fg:#1d1d1f; --muted:#8a8578; --card:#ffffff; --line:#e6e0d4;
+    --hl:#fff2b8; --accent:#c0392b;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#14140f; --fg:#e8e4da; --muted:#8f897c; --card:#1e1e18; --line:#33322a; --hl:#4a3f16; }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:18px; line-height:1.95; -webkit-text-size-adjust:100%;
+    padding-bottom:40vh;
+  }
+  header{
+    position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+    padding:8px 16px calc(8px + env(safe-area-inset-top,0px));
+  }
+  .hrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  h1{font-size:14px;margin:0;font-weight:600;letter-spacing:.1px}
+  .sub{font-size:12px;color:var(--muted)}
+  .ctrl{display:flex;gap:7px;margin-top:6px;align-items:center;flex-wrap:wrap}
+  button{
+    font:inherit;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--fg);cursor:pointer;
+  }
+  button:active{transform:scale(.97)}
+  button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .prog{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  main{max-width:720px;margin:0 auto;padding:22px 20px 40px}
+  p{margin:0 0 1.15em;text-align:left;hyphens:auto;overflow-wrap:break-word}
+  .s{cursor:pointer;border-radius:4px;transition:background .12s;-webkit-tap-highlight-color:transparent}
+  .s:hover{background:color-mix(in srgb, var(--fg) 6%, transparent)}
+  .s.active{background:var(--hl)}
+  .zh{display:none;color:var(--muted);font-size:.86em;line-height:1.75;margin:.25em 0 .5em;padding-left:.7em;border-left:2px solid var(--line)}
+  body.showall .zh{display:block}
+  .tip{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.65}
+  .gloss{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:14.5px}
+  .gloss summary{cursor:pointer;color:var(--muted);font-size:13px}
+  .gloss dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 0}
+  .gloss dt{font-weight:600;white-space:nowrap}
+  .gloss dd{margin:0;color:var(--muted)}
+  /* bottom sheet */
+  #sheet{
+    position:fixed;left:0;right:0;bottom:0;z-index:20;
+    background:var(--card);border-top:1px solid var(--line);
+    border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.18);
+    padding:14px 20px calc(18px + env(safe-area-inset-bottom,0px));
+    transform:translateY(110%);transition:transform .22s ease;
+    max-width:760px;margin:0 auto;
+  }
+  #sheet.open{transform:translateY(0)}
+  #sheet .lbl{font-size:11.5px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+  #sheet .txt{font-size:16.5px;line-height:1.8;max-height:40vh;overflow:auto}
+  #sheet .nav{display:flex;gap:8px;margin-top:12px}
+  #sheet .nav .sp{flex:1}
+  @media (min-width:800px){
+    #sheet{left:50%;right:auto;transform:translate(-50%,110%);width:760px;border-radius:18px;bottom:18px;border:1px solid var(--line)}
+    #sheet.open{transform:translate(-50%,0)}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow"><h1>Children's use of social media</h1><span class="sub">2026 年 6 月 · 第 1 套 · Passage One（Q46–50）</span></div>
+  <div class="ctrl">
+    <button id="fsDown" aria-label="字号减小">A−</button>
+    <button id="fsUp" aria-label="字号增大">A+</button>
+    <button id="allT">显示全部译文</button>
+    <span class="prog" id="prog">0 / 21</span>
+  </div>
+</header>
+<main>
+  <p class="tip">点任意一句 → 底部弹出中文译文（再点别处关闭）。长按选中单词 → 系统词典查词。A+/A− 调字号，设置会自动记住。</p>
+<p><span class="s" data-i="0" data-zh="儿童使用社交媒体是个问题。">Children's use of social media is a problem.</span> <span class="s" data-i="1" data-zh="但这并不意味着就该把它禁掉。">That doesn't mean it should be stopped.</span> <span class="s" data-i="2" data-zh="虽然更小的孩子不该接触那些以 13 岁为最低年龄的平台，但要设想出一个禁止青少年使用身边成年人用来安排生活的平台和通讯系统的世界，既不现实也不可取。">While younger children should not be on platforms where 13 is the minimum age, it is neither practical nor desirable to imagine a world in which teenagers are prevented from accessing the platforms and messaging systems that the adults around them use to organise their lives.</span></p>
+<p><span class="s" data-i="3" data-zh="但是，各个年龄段的人在屏幕和智能手机上获得的愉悦与刺激，绝不能让我们忽视以这种方式消磨时间可能造成的危害。">But the pleasure and stimulation that people of all ages find on their screens and smartphones must not blind us to the harm that spending time in this way can cause.</span> <span class="s" data-i="4" data-zh="英国少女抑郁率高得惊人，且与使用社交媒体的时长密切相关——这一发现令人极度担忧。">The finding that the alarmingly high rate of depression in British teenage girls is closely correlated to time spent on social media is extremely concerning.</span> <span class="s" data-i="5" data-zh="研究发现，每五名女孩中就有两人每天使用社交媒体至少三小时，而达到同等程度的男孩只有前者的一半。">Research found that two in five girls are on social media for at least three hours a day — with half as many boys engaged to the same extent.</span> <span class="s" data-i="6" data-zh="超过三分之一的抑郁女孩遭遇过网络骚扰。">More than a third of depressed girls have experienced online harassment.</span> <span class="s" data-i="7" data-zh="约半数受影响女孩的睡眠受到干扰，而抑郁男孩中这一比例为 20%。">About half of affected girls suffered disrupted sleep, compared with 20% of depressed boys.</span></p>
+<p><span class="s" data-i="8" data-zh="尽管该研究并未证明社交媒体导致抑郁，但“两者存在关联”这一发现的重要性不应被低估。">Although the research does not prove that social media causes depression, the importance of the finding that there is a connection should not be underestimated.</span> <span class="s" data-i="9" data-zh="学校在传递网络霸凌风险的关键信息方面做了重要的工作。">Schools have done important work in communicating key messages about the risks of online abuse.</span> <span class="s" data-i="10" data-zh="但涉及“屏幕使用时间”这类更宽泛的问题时，许多专业人士和家长一样感到困惑和不确定。">But when it comes to broader questions about “screen time”, many professionals as well as parents are confused and uncertain.</span></p>
+<p><span class="s" data-i="11" data-zh="卫生大臣马特·汉考克希望就使用时长和年龄限制制定官方指南。">The health secretary, Matt Hancock, wants official guidelines on time and age limits.</span> <span class="s" data-i="12" data-zh="这个想法好在简单明了，不过一些专家质疑其效果，呼吁做出更细致的区分，认为上网时间本身并不是坏事，关键在于你在做什么。">This idea has the virtue of simplicity, though some experts question its effects and call for a greater degree of differentiation, arguing that time online by itself is not a bad thing and it all depends on what you are doing.</span> <span class="s" data-i="13" data-zh="同样将在今年出台的还有信息专员伊丽莎白·德纳姆的《适龄设计规范》，涉及儿童个人数据的使用。">Also due this year is information commissioner Elizabeth Denham's Age Appropriate Design Code, covering the use of children's personal data.</span> <span class="s" data-i="14" data-zh="这两项举措都值得欢迎。">Both initiatives are welcome.</span> <span class="s" data-i="15" data-zh="但政府是在追赶。">But the government is playing catch-up.</span> <span class="s" data-i="16" data-zh="对数字媒体巨头的法定监管早已是迟到的必需。">Statutory regulation of the digital media giants is long overdue.</span> <span class="s" data-i="17" data-zh="迄今为止未能保护儿童免遭数据采集和定向广告侵扰，其令人震惊的程度，不亚于这些公司自身对儿童心理健康表现出的漠不关心。">The failure to protect children from data harvesting and targeted advertising thus far is as shocking as the lack of concern shown by the companies themselves with regard to children's psychological health.</span></p>
+<p><span class="s" data-i="18" data-zh="当然，社交媒体公司并非一切弊病的根源，也容易成为政客现成的靶子——他们急于把注意力从资源不足的学校和医疗服务上引开。">Of course, social media companies are not the source of all our ills, and can offer a too-easy target for politicians keen to divert attention from inadequately resourced schools and health services.</span> <span class="s" data-i="19" data-zh="年轻人抑郁发生率上升还有其他原因：在学业乃至人生中取得成功的压力不断加大——要出名、要漂亮、要有钱——常被认为是痛苦或焦虑的来源，而这些问题若被其他因素加剧又得不到疏解，就可能恶化为疾病。">There are other reasons for the rising incidence of depression in young people, with increasing pressure to succeed in education and in life more broadly — to be famous, beautiful, rich — often cited as a source of unhappiness or anxiety which can, if aggravated by other factors, and not managed, tip into ill health.</span> <span class="s" data-i="20" data-zh="保护儿童，不只是让他们免受人身威胁。">Safeguarding means more than the avoidance of physical threat.</span></p>
+<details class="gloss"><summary>重点词 17 个</summary><dl><dt>minimum age</dt><dd>最低年龄</dd><dt>blind sb to sth</dt><dd>使某人看不见／忽视某事</dd><dt>be correlated to</dt><dd>与……相关</dd><dt>harassment</dt><dd>骚扰</dd><dt>disrupted sleep</dt><dd>被打断的睡眠</dd><dt>underestimate</dt><dd>低估</dd><dt>screen time</dt><dd>屏幕使用时间</dd><dt>differentiation</dt><dd>区分，差异化</dd><dt>catch-up</dt><dd>追赶（play catch-up 追赶）</dd><dt>statutory</dt><dd>法定的</dd><dt>overdue</dt><dd>早该发生的，迟到的</dd><dt>data harvesting</dt><dd>数据采集</dd><dt>divert attention from</dt><dd>把注意力从……引开</dd><dt>incidence</dt><dd>发生率</dd><dt>aggravate</dt><dd>加重，恶化</dd><dt>tip into</dt><dd>滑向，转为</dd><dt>safeguarding</dt><dd>保护（未成年人）</dd></dl></details>
+</main>
+<div id="sheet" role="dialog" aria-live="polite">
+  <div class="lbl" id="slbl">译文</div>
+  <div class="txt" id="stxt"></div>
+  <div class="nav">
+    <button id="prev">← 上一句</button>
+    <button id="next" class="sp">下一句 →</button>
+    <button id="close">关闭</button>
+  </div>
+</div>
+<script>
+(function(){
+  var root=document.documentElement, cur=-1;
+  var S=[].slice.call(document.querySelectorAll('.s'));
+  var sheet=document.getElementById('sheet'), txt=document.getElementById('stxt'), prog=document.getElementById('prog');
+  var seen={};
+  function open(i){
+    if(i<0||i>=S.length) return;
+    if(cur>=0) S[cur].classList.remove('active');
+    cur=i; S[i].classList.add('active'); seen[i]=1;
+    txt.textContent=S[i].dataset.zh;
+    sheet.classList.add('open');
+    prog.textContent=(i+1)+' / '+S.length;
+    var el=S[i].getBoundingClientRect();
+    var sy=window.scrollY;
+    if(el.bottom>window.innerHeight*0.52){
+      window.scrollTo({top: sy+el.top-window.innerHeight*0.30, behavior:'smooth'});
+    }
+  }
+  function close(){sheet.classList.remove('open'); if(cur>=0) S[cur].classList.remove('active'); cur=-1;}
+  S.forEach(function(el){
+    el.addEventListener('click',function(e){
+      var sel=window.getSelection();
+      if(sel && String(sel).length>0) return;   // 正在选词查词典，不要触发
+      open(Number(el.dataset.i));
+    });
+  });
+  document.getElementById('prev').onclick=function(){open(cur-1)};
+  document.getElementById('next').onclick=function(){open(cur+1)};
+  document.getElementById('close').onclick=close;
+  document.getElementById('allT').onclick=function(){
+    document.body.classList.toggle('showall');
+    this.classList.toggle('on');
+    this.textContent=document.body.classList.contains('showall')?'隐藏全部译文':'显示全部译文';
+  };
+  var fs=Number(localStorage.getItem('cet6_fs')||18);
+  function setFs(v){fs=Math.min(26,Math.max(15,v));root.style.fontSize=fs+'px';localStorage.setItem('cet6_fs',fs);}
+  setFs(fs);
+  document.getElementById('fsUp').onclick=function(){setFs(fs+1)};
+  document.getElementById('fsDown').onclick=function(){setFs(fs-1)};
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  document.addEventListener('click',function(e){
+    if(!sheet.contains(e.target) && !e.target.classList.contains('s')) close();
+  });
+})();
+</script>
+</body>
+</html>

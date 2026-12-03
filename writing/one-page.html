@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>六级作文 · 一页纸</title>
 <style>
-  :root{--bg:#fbf9f4;--fg:#1d1d1f;--muted:#8a8578;--card:#fff;--line:#e6e0d4;--accent:#c0392b;--hl:#fff2b8;--hl2:#e8f4d9}
-  @media (prefers-color-scheme: dark){:root{--bg:#14140f;--fg:#e8e4da;--muted:#8f897c;--card:#1e1e18;--line:#33322a;--hl:#4a3f16;--hl2:#1f3a26}}
+  :root{--bg:#fbf9f4;--fg:#1d1d1f;--muted:#8a8578;--card:#fff;--line:#e6e0d4;--accent:#c0392b;--hl:#fdf3d0;--hl2:#eaf5ec}
+  @media (prefers-color-scheme: dark){:root{--bg:#14140f;--fg:#e8e4da;--muted:#8f897c;--card:#1e1e18;--line:#33322a;--hl:#3d3418;--hl2:#1b2e22}}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.85;font-size:16px}
   main{max-width:700px;margin:0 auto;padding:40px 20px 90px}
@@ -25,8 +25,11 @@
   .essay{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0 8px}
   .essay p{margin:0 0 1em}
   .essay p:last-child{margin-bottom:0}
-  .legend{font-size:12px;color:var(--muted);margin:0 0 18px}
-  .legend span{display:inline-block;margin-right:14px}
+  .legend{font-size:12px;color:var(--muted);margin:0 0 14px;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+  .legend button{font:inherit;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;margin-left:auto}
+  body.clean .tpl,body.clean .fill{background:none;padding:0;border-bottom:0}
+  @media print{.legend button{display:none}}
+  .legend span{display:inline-block}
   .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:1px}
   dl.grid{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;margin:0;font-size:14.5px}
   dl.grid dt{color:var(--muted);text-decoration:line-through}
@@ -63,8 +66,8 @@
     <li><b>第三段 2 句</b>：In conclusion, ______.<br>If we spare no efforts to ______, the future of ______ will be both hopeful and rosy.</li>
   </ol>
 
-  <h2>二、照着模板写的一篇（180 词）</h2>
-  <p class="legend"><span><i style="background:var(--hl)"></i>模板句，背下来</span><span><i style="background:var(--hl2)"></i>要换的主题词</span></p>
+  <h2>二、照着模板写的一篇（175 词）</h2>
+  <p class="legend"><span><i style="background:var(--hl)"></i>模板句，背下来</span><span><i style="background:var(--hl2)"></i>要换的主题词</span><button id="clean">隐藏标注</button></p>
   <div class="essay en">
     <p><span class="fill">“Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence.”</span> <span class="tpl">In my view, this statement is well-grounded, and it is of great necessity for college students to</span> <span class="fill">learn traditional culture well</span>. <span class="tpl">Reasons and concrete evidence to support my viewpoint are as follows.</span></p>
     <p><span class="tpl">In the first place, there is no doubt that</span> <span class="fill">traditional culture gives us a sense of identity</span>. <span class="fill">When we understand where we come from, we are less likely to feel lost in a fast-changing world.</span> <span class="tpl">Moreover, no one can deny that</span> <span class="fill">it helps us communicate with foreigners</span>. <span class="tpl">As an old saying goes, where there is</span> <span class="fill">a cultural root</span>, <span class="tpl">there is</span> <span class="fill">confidence</span>. <span class="tpl">Last but not least, I firmly believe that</span> <span class="fill">culture is a bridge rather than a barrier</span>. <span class="tpl">The more</span> <span class="fill">we share our heritage</span>, <span class="tpl">the more</span> <span class="fill">respect we will earn</span>.</p>
@@ -114,6 +117,12 @@
     模板整理自本人复习笔记，范文为示例写法，可套用到任意引语型题目。<br>
     建议在浏览器里「打印 → 存为 PDF」，或直接加到手机主屏幕随时看。
   </footer>
+<script>
+document.getElementById('clean').addEventListener('click', function(){
+  var on = document.body.classList.toggle('clean');
+  this.textContent = on ? '恢复标注' : '隐藏标注';
+});
+</script>
 </main>
 </body>
 </html>

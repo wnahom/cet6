@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tax havens and profit shifting</title>
+<style>
+  :root{--bg:#fbf9f4;--fg:#1d1d1f;--muted:#8a8578;--card:#fff;--line:#e6e0d4;--hl:#fff2b8;--accent:#c0392b}
+  @media (prefers-color-scheme: dark){:root{--bg:#14140f;--fg:#e8e4da;--muted:#8f897c;--card:#1e1e18;--line:#33322a;--hl:#4a3f16}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:18px;line-height:1.95;-webkit-text-size-adjust:100%;padding-bottom:40vh}
+  header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-top,0px))}
+  .hrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  h1{font-size:14px;margin:0;font-weight:600}
+  .sub{font-size:12px;color:var(--muted)}
+  .ctrl{display:flex;gap:7px;margin-top:6px;align-items:center;flex-wrap:wrap}
+  button{font:inherit;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+  button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .prog{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  main{max-width:720px;margin:0 auto;padding:22px 20px 40px}
+  p{margin:0 0 1.15em;text-align:left;hyphens:auto;overflow-wrap:break-word}
+  .s{cursor:pointer;border-radius:4px;transition:background .12s;-webkit-tap-highlight-color:transparent}
+  .s:hover{background:color-mix(in srgb,var(--fg) 6%,transparent)}
+  .s.active{background:var(--hl)}
+  .tip{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.65}
+  .gloss{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:14.5px}
+  .gloss summary{cursor:pointer;color:var(--muted);font-size:13px}
+  .gloss dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 0}
+  .gloss dt{font-weight:600;white-space:nowrap}
+  .gloss dd{margin:0;color:var(--muted)}
+  #sheet{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.18);padding:14px 20px calc(18px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .22s ease;max-width:760px;margin:0 auto}
+  #sheet.open{transform:translateY(0)}
+  #sheet .lbl{font-size:11.5px;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  #sheet .txt{font-size:16.5px;line-height:1.8;max-height:40vh;overflow:auto}
+  #sheet .nav{display:flex;gap:8px;margin-top:12px}
+  #sheet .nav .sp{flex:1}
+  @media (min-width:800px){#sheet{left:50%;right:auto;transform:translate(-50%,110%);width:760px;border-radius:18px;bottom:18px;border:1px solid var(--line)}#sheet.open{transform:translate(-50%,0)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow"><h1>Tax havens and profit shifting</h1><span class="sub">2026 年 6 月 · 第 1 套 · Passage Two（Q51–55）</span></div>
+  <div class="ctrl">
+    <button id="fsDown">A-</button><button id="fsUp">A+</button>
+    <button id="allT">显示全部译文</button>
+    <span class="prog" id="prog">0 / 20</span>
+  </div>
+</header>
+<main>
+  <p class="tip">点任意一句 → 底部弹出译文。长按选中单词 → 系统词典。设置会自动记住。</p>
+        <p>
+          <span class="s" data-i="0" data-zh="大约十年前，由世界最大经济体组成的二十国集团（G-20）同意严厉打击跨国公司滥用避税天堂的行为。">About a decade ago, the G-20, a forum of the world’s biggest economies, agreed to crack down on multinational corporations’ abusive use of tax havens.</span>
+          <span class="s" data-i="1" data-zh="由此产生了一项计划，旨在遏制那些使大块企业利润逃避税务机关监管的做法。">This resulted in a plan that aimed to curb practices that shielded a large chunk of corporate profits from tax authorities.</span>
+          <span class="s" data-i="2" data-zh="但避税天堂的使用并未得到约束——巴哈马、开曼群岛这类实际税率极低甚至为零的国家和地区——问题反而越来越严重。">But instead of reining in the use of tax havens — countries such as the Bahamas and Cayman Islands with very low or no effective tax rates — the problem has only gotten worse.</span>
+        </p>
+        <p>
+          <span class="s" data-i="3" data-zh="在一项新研究中，我们测算出在避税天堂申报的、无法用该国雇员、工厂和研究等正常经济活动解释的超额利润。">In a new study, we measured the excessive profits reported in tax havens that cannot be explained by ordinary economic activity such as employees, factories and research in that country.</span>
+          <span class="s" data-i="4" data-zh="我们的发现揭示出一个惊人的模式：企业人为地把账面利润转移到避税天堂，而且自上世纪 80 年代以来从未停止。">Our findings show a striking pattern of artificial shifting of paper profits to tax havens by corporations, which has been relentless since the 1980s.</span>
+          <span class="s" data-i="5" data-zh="我们发现，2019 年全球最大的跨国企业将其在其他国家赚取的 37% 的利润——9690 亿美元——转移到了避税天堂。">We found that the world’s biggest multinational businesses shifted 37% of the profits — $969 billion — they earned in other countries to tax havens in 2019.</span>
+          <span class="s" data-i="6" data-zh="这一数字在上世纪 70 年代还不到 2%。">The figure was less than 2% in the 1970s.</span>
+        </p>
+        <p>
+          <span class="s" data-i="7" data-zh="大幅增长的主要原因，是 80 年代避税行业的兴起，以及美国的相关政策使利润从高税国转移到避税天堂变得更加容易。">The main reasons for the large increase were the growth of the tax avoidance industry in the 1980s and US policies that made it easier to shift profits from high-tax countries to tax havens.</span>
+          <span class="s" data-i="8" data-zh="我们估计，由此造成的企业税收流失在 2019 年达到企业总收入的 10%，而 70 年代还不足 0.1%。">We estimate that the amount of corporate taxes lost as a result reached 10% of total corporate revenue in 2019, up from less than 0.1% in the 1970s.</span>
+          <span class="s" data-i="9" data-zh="2019 年，全球各国政府的税收损失总计 2500 亿美元。">In 2019, the total government tax loss globally was $250 billion.</span>
+          <span class="s" data-i="10" data-zh="仅美国跨国企业就占了其中约一半，其次是英国和德国。">US multinational corporations alone accounted for about half of that, followed by the UK and Germany.</span>
+        </p>
+        <p>
+          <span class="s" data-i="11" data-zh="政策制定者该如何解决这个问题？">How do policymakers fix this?</span>
+          <span class="s" data-i="12" data-zh="迄今为止，整个世界一直试图通过逐步削减甚至取消企业税来解决这一问题。">So far, the world as a whole has been trying to solve this problem by cutting or scrapping corporate taxes in a very gradual way.</span>
+          <span class="s" data-i="13" data-zh="过去 40 年，全球实际企业税率从 23% 降至 17%。">In the past 40 years, the global effective corporate tax rate has fallen from 23% to 17%.</span>
+          <span class="s" data-i="14" data-zh="与此同时，各国政府更加依赖消费税。">At the same time, governments have relied more heavily on consumption taxes.</span>
+          <span class="s" data-i="15" data-zh="但利润转移的根源在于其中的激励因素，比如其他国家的企业税率过于优厚或宽松。">But the root cause of profit-shifting is the incentives involved, such as generous or lenient corporate tax rates in other countries.</span>
+        </p>
+        <p>
+          <span class="s" data-i="16" data-zh="如果各国能就比如 20% 的全球最低企业税率达成一致，利润转移问题就会基本消失，因为避税天堂将不复存在。">If countries could agree on a global minimum corporate tax rate of, say, 20%, the problem of profit-shifting would largely disappear, as tax havens would simply cease to exist.</span>
+          <span class="s" data-i="17" data-zh="这正是 2021 年 130 多个国家签署的机制：15% 的最低税率即将在欧盟、英国、日本、印度尼西亚等许多国家开始实施。">This type of mechanism is exactly what more than 130 countries signed onto in 2021, with implementation of a 15% minimum tax set to begin soon in the EU, UK, Japan, Indonesia and many other countries.</span>
+          <span class="s" data-i="18" data-zh="值得注意的是，美国未能通过这项立法。">The US has notably not been able to pass this legislation.</span>
+          <span class="s" data-i="19" data-zh="我们的研究表明，实施此类税制改革对于扭转越来越多企业利润流向避税天堂的趋势是必要的——这些利润本应在企业运营和创造价值的国家被征税。">Our research suggests implementing this type of tax reform is necessary in reversing the shift of ever-greater amounts of corporate profits to tax havens — instead of being taxed by the governments where they operate and create value.</span>
+        </p>
+      <details class="gloss"><summary>重点词 / 表达 14 条</summary><dl>
+        <dt>tax haven</dt><dd>避税天堂</dd>
+        <dt>crack down on</dt><dd>严厉打击</dd>
+        <dt>curb</dt><dd>遏制</dd>
+        <dt>shield ... from</dt><dd>使……免受</dd>
+        <dt>rein in</dt><dd>约束，控制</dd>
+        <dt>effective tax rate</dt><dd>实际税率</dd>
+        <dt>paper profits</dt><dd>账面利润</dd>
+        <dt>relentless</dt><dd>不间断的</dd>
+        <dt>tax avoidance</dt><dd>避税</dd>
+        <dt>scrap</dt><dd>取消，废弃</dd>
+        <dt>incentive</dt><dd>激励，诱因</dd>
+        <dt>lenient</dt><dd>宽松的</dd>
+        <dt>legislation</dt><dd>立法</dd>
+        <dt>reverse</dt><dd>扭转</dd>
+      </dl></details>
+</main>
+<div id="sheet" role="dialog" aria-live="polite">
+  <div class="lbl">译文</div>
+  <div class="txt" id="stxt"></div>
+  <div class="nav"><button id="prev">上一句</button><button id="next" class="sp">下一句</button><button id="close">关闭</button></div>
+</div>
+<script>
+(function(){
+  var cur=-1,S=[].slice.call(document.querySelectorAll('.s'));
+  var sheet=document.getElementById('sheet'),txt=document.getElementById('stxt'),prog=document.getElementById('prog');
+  function open(i){if(i<0||i>=S.length)return;if(cur>=0)S[cur].classList.remove('active');cur=i;S[i].classList.add('active');txt.textContent=S[i].dataset.zh;sheet.classList.add('open');prog.textContent=(i+1)+' / '+S.length;
+    var r=S[i].getBoundingClientRect(); if(r.bottom>window.innerHeight*0.52){window.scrollTo({top:window.scrollY+r.top-window.innerHeight*0.30,behavior:'smooth'});}}
+  function close(){sheet.classList.remove('open');if(cur>=0)S[cur].classList.remove('active');cur=-1;}
+  S.forEach(function(el){el.addEventListener('click',function(){var s=window.getSelection();if(s&&String(s).length>0)return;open(Number(el.dataset.i))})});
+  document.getElementById('prev').onclick=function(){open(cur-1)};
+  document.getElementById('next').onclick=function(){open(cur+1)};
+  document.getElementById('close').onclick=close;
+  document.getElementById('allT').onclick=function(){document.body.classList.toggle('showall');this.classList.toggle('on');this.textContent=document.body.classList.contains('showall')?'隐藏全部译文':'显示全部译文'};
+  var fs=Number(localStorage.getItem('cet6_fs')||18);
+  function setFs(v){fs=Math.min(26,Math.max(15,v));document.documentElement.style.fontSize=fs+'px';localStorage.setItem('cet6_fs',fs)}
+  setFs(fs);
+  document.getElementById('fsUp').onclick=function(){setFs(fs+1)};
+  document.getElementById('fsDown').onclick=function(){setFs(fs-1)};
+  document.addEventListener('click',function(e){if(!sheet.contains(e.target)&&!e.target.classList.contains('s'))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();
+</script>
+</body></html>

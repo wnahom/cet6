@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Self-discipline at work</title>
+<style>
+  :root{--bg:#fbf9f4;--fg:#1d1d1f;--muted:#8a8578;--card:#fff;--line:#e6e0d4;--hl:#fff2b8;--accent:#c0392b}
+  @media (prefers-color-scheme: dark){:root{--bg:#14140f;--fg:#e8e4da;--muted:#8f897c;--card:#1e1e18;--line:#33322a;--hl:#4a3f16}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:18px;line-height:1.95;-webkit-text-size-adjust:100%;padding-bottom:40vh}
+  header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-top,0px))}
+  .hrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  h1{font-size:14px;margin:0;font-weight:600}
+  .sub{font-size:12px;color:var(--muted)}
+  .ctrl{display:flex;gap:7px;margin-top:6px;align-items:center;flex-wrap:wrap}
+  button{font:inherit;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+  button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .prog{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  main{max-width:720px;margin:0 auto;padding:22px 20px 40px}
+  p{margin:0 0 1.15em;text-align:left;hyphens:auto;overflow-wrap:break-word}
+  .s{cursor:pointer;border-radius:4px;transition:background .12s;-webkit-tap-highlight-color:transparent}
+  .s:hover{background:color-mix(in srgb,var(--fg) 6%,transparent)}
+  .s.active{background:var(--hl)}
+  .tip{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.65}
+  .gloss{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:14.5px}
+  .gloss summary{cursor:pointer;color:var(--muted);font-size:13px}
+  .gloss dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 0}
+  .gloss dt{font-weight:600;white-space:nowrap}
+  .gloss dd{margin:0;color:var(--muted)}
+  #sheet{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.18);padding:14px 20px calc(18px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .22s ease;max-width:760px;margin:0 auto}
+  #sheet.open{transform:translateY(0)}
+  #sheet .lbl{font-size:11.5px;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  #sheet .txt{font-size:16.5px;line-height:1.8;max-height:40vh;overflow:auto}
+  #sheet .nav{display:flex;gap:8px;margin-top:12px}
+  #sheet .nav .sp{flex:1}
+  @media (min-width:800px){#sheet{left:50%;right:auto;transform:translate(-50%,110%);width:760px;border-radius:18px;bottom:18px;border:1px solid var(--line)}#sheet.open{transform:translate(-50%,0)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow"><h1>Self-discipline at work</h1><span class="sub">2026 年 6 月 · 第 2 套 · Passage One（Q46–50）</span></div>
+  <div class="ctrl">
+    <button id="fsDown">A-</button><button id="fsUp">A+</button>
+    <button id="allT">显示全部译文</button>
+    <span class="prog" id="prog">0 / 22</span>
+  </div>
+</header>
+<main>
+  <p class="tip">点任意一句 → 底部弹出译文。长按选中单词 → 系统词典。设置会自动记住。</p>
+        <p>
+          <span class="s" data-i="0" data-zh="自律在工作中是什么样子？">What does self-discipline look like at work?</span>
+          <span class="s" data-i="1" data-zh="有时，它是抵制诱惑的能力，比如那些让你逃避某项任务的干扰。">Sometimes, it’s the ability to resist temptation, such as distractions to avoid a particular task.</span>
+          <span class="s" data-i="2" data-zh="另一些时候，它是在精力和动力都很低时仍坚持做一件事的能力。">Other times it’s the ability to persist with a task when your energy and motivation seem low.</span>
+          <span class="s" data-i="3" data-zh="你认为自己的自律本质上是怎样的？">What do you believe about the nature of your own self-discipline?</span>
+        </p>
+        <p>
+          <span class="s" data-i="4" data-zh="它是一种靠内在能量运转、用一次就消耗一点的东西吗？">Is it something that runs on internal energy that is spent with use?</span>
+          <span class="s" data-i="5" data-zh="还是说，你越是运用它、坚持下去，它反而越被增强？">Or is it something that is bolstered as you apply it and persist?</span>
+          <span class="s" data-i="6" data-zh="你的答案很重要，因为它决定了你能感受到多少自律。">Your answer matters, as it determines how much self-discipline you experience.</span>
+          <span class="s" data-i="7" data-zh="多年来，心理学研究一直把自制力看作一种会随使用而消耗、需要通过休息或睡眠来恢复的资源。">For years, research in psychology pointed to self-control as a resource that is depleted with use and needs to be restored through breaks, rest, or sleep.</span>
+          <span class="s" data-i="8" data-zh="但最近的研究开始强调心态的重要性。">More recently, however, research points to the importance of mindset.</span>
+        </p>
+        <p>
+          <span class="s" data-i="9" data-zh="如果你把自律视为一种可耗尽的资源，你的意志力往往会越用越弱。">If you view self-discipline as an expendable resource, your willpower tends to fade with use.</span>
+          <span class="s" data-i="10" data-zh="但如果你相信运用自制力能增强并滋养它，那么当你抵制诱惑、或逼自己完成不情愿做的事时，体验很可能就是如此。">If you believe that exercising your self-control strengthens and fuels it, that is more likely to be your experience as you resist temptation or push yourself to get something done that is not appealing.</span>
+          <span class="s" data-i="11" data-zh="如果你还不认为自律是一种能自我滋养的力量，那你可以怎么做？">If you don’t already view self-discipline as a force that feeds itself, what might you do?</span>
+          <span class="s" data-i="12" data-zh="回想那些你起初难以抵挡诱惑、难以开始或坚持下去，但最终仍然推进并完成任务、达成目标的时刻。">Reflect on times that you had initial difficulty resisting temptation, getting started on something, or sticking with it, but pushed ahead and accomplished the task or met the goal.</span>
+          <span class="s" data-i="13" data-zh="这正是我们所说的关于自律的这种信念所对应的体验；你既然已经有过这样的经历，就证明它是可能的。">That’s the kind of experience we’re talking about with this particular belief about self-discipline, and you’ve already had such an experience, so you’ve shown that it’s possible.</span>
+        </p>
+        <p>
+          <span class="s" data-i="14" data-zh="当你感到意志力和动力正在消退时，回想那些过往经历，并想象同样的事情正在此刻发生。">When you feel your willpower and motivation fading, remind yourself of those previous experiences and imagine the same happening now.</span>
+          <span class="s" data-i="15" data-zh="如果你的经历一直表明自制力会随使用而减弱、你需要休息来充电，又该怎么办？">What if your experiences have always seemed to indicate that your self-control diminishes with use, and you need breaks to recharge?</span>
+          <span class="s" data-i="16" data-zh="只要你有条件休息，这本身没什么问题。">There’s nothing wrong with that as long as you can afford to take those breaks.</span>
+          <span class="s" data-i="17" data-zh="如果没有这个条件，就提醒自己：并不是所有人都把自律当作会耗尽的资源；此时若专注于积蓄更多能量，而不是一味想着坚持有多难、自己多需要休息，你的体验或许会不同。">If not, remind yourself that not everyone experiences self-discipline as a depletable resource and that your experience might be different if you focus on gathering more energy at this point rather than focusing on how difficult it is to continue or the need for a break.</span>
+        </p>
+        <p>
+          <span class="s" data-i="18" data-zh="此外，如果你认识某个自律的榜样，就想象这个人处在你的处境中，依然坚持着这项任务。">Also, if you know someone who is a role model of self-discipline, picture that person in your situation, persisting in the task.</span>
+          <span class="s" data-i="19" data-zh="无论用什么方法，在推进、继续取得进展的过程中，一定要在心理上强化自己：为自己能坚持付出更多意志力而感到自豪。">Regardless of how you do it, as you push forward to continue to accomplish progress, be sure to mentally reinforce yourself by taking pride in your ability to exert more willpower as you persist.</span>
+          <span class="s" data-i="20" data-zh="付出意志力带来的好处是累积的。">The benefits of exerting willpower are cumulative.</span>
+          <span class="s" data-i="21" data-zh="自律就像肌肉：每当你抵制诱惑、或在缺乏动力时仍坚持一项任务，你都在强化这块肌肉，从而在将来类似的情境中付出更少的努力、遇到更小的阻力。">Your self-discipline is akin to a muscle, and each time you resist temptation or persist in a task despite a lack of motivation, you strengthen that muscle, leading to less effort and resistance in similar instances in the future.</span>
+        </p>
+      <details class="gloss"><summary>重点词 / 表达 13 条</summary><dl>
+        <dt>self-discipline</dt><dd>自律</dd>
+        <dt>resist temptation</dt><dd>抵制诱惑</dd>
+        <dt>persist with</dt><dd>坚持做</dd>
+        <dt>bolster</dt><dd>增强，支持</dd>
+        <dt>deplete</dt><dd>耗尽</dd>
+        <dt>expendable</dt><dd>可消耗的</dd>
+        <dt>willpower</dt><dd>意志力</dd>
+        <dt>mindset</dt><dd>心态</dd>
+        <dt>recharge</dt><dd>充电，恢复精力</dd>
+        <dt>role model</dt><dd>榜样</dd>
+        <dt>cumulative</dt><dd>累积的</dd>
+        <dt>be akin to</dt><dd>类似于</dd>
+        <dt>exert</dt><dd>施加（努力、影响）</dd>
+      </dl></details>
+</main>
+<div id="sheet" role="dialog" aria-live="polite">
+  <div class="lbl">译文</div>
+  <div class="txt" id="stxt"></div>
+  <div class="nav"><button id="prev">上一句</button><button id="next" class="sp">下一句</button><button id="close">关闭</button></div>
+</div>
+<script>
+(function(){
+  var cur=-1,S=[].slice.call(document.querySelectorAll('.s'));
+  var sheet=document.getElementById('sheet'),txt=document.getElementById('stxt'),prog=document.getElementById('prog');
+  function open(i){if(i<0||i>=S.length)return;if(cur>=0)S[cur].classList.remove('active');cur=i;S[i].classList.add('active');txt.textContent=S[i].dataset.zh;sheet.classList.add('open');prog.textContent=(i+1)+' / '+S.length;
+    var r=S[i].getBoundingClientRect(); if(r.bottom>window.innerHeight*0.52){window.scrollTo({top:window.scrollY+r.top-window.innerHeight*0.30,behavior:'smooth'});}}
+  function close(){sheet.classList.remove('open');if(cur>=0)S[cur].classList.remove('active');cur=-1;}
+  S.forEach(function(el){el.addEventListener('click',function(){var s=window.getSelection();if(s&&String(s).length>0)return;open(Number(el.dataset.i))})});
+  document.getElementById('prev').onclick=function(){open(cur-1)};
+  document.getElementById('next').onclick=function(){open(cur+1)};
+  document.getElementById('close').onclick=close;
+  document.getElementById('allT').onclick=function(){document.body.classList.toggle('showall');this.classList.toggle('on');this.textContent=document.body.classList.contains('showall')?'隐藏全部译文':'显示全部译文'};
+  var fs=Number(localStorage.getItem('cet6_fs')||18);
+  function setFs(v){fs=Math.min(26,Math.max(15,v));document.documentElement.style.fontSize=fs+'px';localStorage.setItem('cet6_fs',fs)}
+  setFs(fs);
+  document.getElementById('fsUp').onclick=function(){setFs(fs+1)};
+  document.getElementById('fsDown').onclick=function(){setFs(fs-1)};
+  document.addEventListener('click',function(e){if(!sheet.contains(e.target)&&!e.target.classList.contains('s'))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();
+</script>
+</body></html>

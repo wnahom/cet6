@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teens and smartphones</title>
+<style>
+  :root{--bg:#fbf9f4;--fg:#1d1d1f;--muted:#8a8578;--card:#fff;--line:#e6e0d4;--hl:#fff2b8;--accent:#c0392b}
+  @media (prefers-color-scheme: dark){:root{--bg:#14140f;--fg:#e8e4da;--muted:#8f897c;--card:#1e1e18;--line:#33322a;--hl:#4a3f16}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:18px;line-height:1.95;-webkit-text-size-adjust:100%;padding-bottom:40vh}
+  header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-top,0px))}
+  .hrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  h1{font-size:14px;margin:0;font-weight:600}
+  .sub{font-size:12px;color:var(--muted)}
+  .ctrl{display:flex;gap:7px;margin-top:6px;align-items:center;flex-wrap:wrap}
+  button{font:inherit;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+  button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .prog{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  main{max-width:720px;margin:0 auto;padding:22px 20px 40px}
+  p{margin:0 0 1.15em;text-align:left;hyphens:auto;overflow-wrap:break-word}
+  .s{cursor:pointer;border-radius:4px;transition:background .12s;-webkit-tap-highlight-color:transparent}
+  .s:hover{background:color-mix(in srgb,var(--fg) 6%,transparent)}
+  .s.active{background:var(--hl)}
+  .tip{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.65}
+  .gloss{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:14.5px}
+  .gloss summary{cursor:pointer;color:var(--muted);font-size:13px}
+  .gloss dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 0}
+  .gloss dt{font-weight:600;white-space:nowrap}
+  .gloss dd{margin:0;color:var(--muted)}
+  #sheet{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.18);padding:14px 20px calc(18px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .22s ease;max-width:760px;margin:0 auto}
+  #sheet.open{transform:translateY(0)}
+  #sheet .lbl{font-size:11.5px;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  #sheet .txt{font-size:16.5px;line-height:1.8;max-height:40vh;overflow:auto}
+  #sheet .nav{display:flex;gap:8px;margin-top:12px}
+  #sheet .nav .sp{flex:1}
+  @media (min-width:800px){#sheet{left:50%;right:auto;transform:translate(-50%,110%);width:760px;border-radius:18px;bottom:18px;border:1px solid var(--line)}#sheet.open{transform:translate(-50%,0)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow"><h1>Teens and smartphones</h1><span class="sub">2026 年 6 月 · 第 2 套 · Passage Two（Q51–55）</span></div>
+  <div class="ctrl">
+    <button id="fsDown">A-</button><button id="fsUp">A+</button>
+    <button id="allT">显示全部译文</button>
+    <span class="prog" id="prog">0 / 23</span>
+  </div>
+</header>
+<main>
+  <p class="tip">点任意一句 → 底部弹出译文。长按选中单词 → 系统词典。设置会自动记住。</p>
+        <p>
+          <span class="s" data-i="0" data-zh="智能手机一直给青少年的父母带来挑战。">Smartphones have always posed challenges for parents of teens.</span>
+          <span class="s" data-i="1" data-zh="从社交媒体应用，到过长的屏幕使用时间，数字世界与现实世界一样充满威胁。">From social media apps to excessive screen time, the digital world is as threatening as the physical.</span>
+          <span class="s" data-i="2" data-zh="一项新研究显示，约半数青少年的父母担心孩子在网上接触露骨内容。">A new study shows that about half of parents of teens are worried about their teens being exposed to explicit content online.</span>
+          <span class="s" data-i="3" data-zh="这当然是合理的担忧。">This is a valid concern, of course.</span>
+        </p>
+        <p>
+          <span class="s" data-i="4" data-zh="但有办法减少露骨内容的传播，从修改孩子手机的设置，到用 Bark 这类应用进行监控。">But there are ways to alleviate the spread of explicit content, from changing the settings in their kids’ phone to monitoring such content with apps like Bark.</span>
+          <span class="s" data-i="5" data-zh="同样令人担忧、甚至更甚的是，青少年花在社交媒体上的时间可能导致焦虑和抑郁。">Just as alarming, if not more so, is that the amount of time teens spend on social media can lead to anxiety and depression.</span>
+          <span class="s" data-i="6" data-zh="屏幕时间过长会产生有害影响，原因有很多，而且都很明显。">Excessive screen time has detrimental effects, for a lot of obvious reasons.</span>
+          <span class="s" data-i="7" data-zh="持续的媒介消费会妨碍与童年相关的健康活动，比如户外活动、锻炼、与朋友和家人交谈。">Constant media consumption inhibits healthy activities associated with childhood, like spending time outside, exercising, talking to friends and family.</span>
+          <span class="s" data-i="8" data-zh="如果它还干扰睡眠，那就更糟了。">If it interferes with sleep, that’s even worse.</span>
+        </p>
+        <p>
+          <span class="s" data-i="9" data-zh="大量研究表明，过度使用智能手机会使青少年产生明显的焦虑、抑郁和孤立感。">Ample research shows too much smartphone use produces significant anxiety, depression, and feelings of isolation in teens.</span>
+          <span class="s" data-i="10" data-zh="青少年登录社交媒体、花时间上网，本是想建立联系，结果却比以往更孤独、更难过。">Teens log on to social media or spend time online trying to make connections, but end up feeling more alone and sadder than ever.</span>
+          <span class="s" data-i="11" data-zh="匿名的交流不仅带来孤立感和孤独感，还增加了网络霸凌的发生率，也让人更容易受到犯罪行为侵害。">Faceless communication not only produces feelings of isolation and loneliness but increases instances of online bullying and susceptibility to criminal conducts.</span>
+        </p>
+        <p>
+          <span class="s" data-i="12" data-zh="尽管我禁止了大部分社交媒体，我仍要和自己的孩子为手机使用时间较劲。">Though I’ve banned most social media, I’ve still battled smartphone time with my own kids.</span>
+          <span class="s" data-i="13" data-zh="很多时候，我真想把孩子的手机扔进最近的湖里。">A lot of the time I wish I could throw my kids’ smartphones into the nearest lake.</span>
+          <span class="s" data-i="14" data-zh="通讯的便利——比如他们训练结束后需要人接回家——常常让人觉得，为了压低屏幕时间、让它更有益，并继续鼓励在户外与朋友家人进行“真实生活”的活动而较劲，并不值得。">The convenience of communication — when they need a ride home from school after practice, for instance — often feels like it isn’t worth the battle to keep their screen time low and productive, and continue to encourage “real-life” activities outside and with friends and family.</span>
+          <span class="s" data-i="15" data-zh="我理解这种上瘾，也常跟孩子说，我不知道自己十几岁时如果有智能手机，会怎么应对。">I understand the addiction and often tell them I’m not sure how I would have handled having a smartphone as a teen.</span>
+          <span class="s" data-i="16" data-zh="作为成年人，我也在与过度使用作斗争。">As an adult, I too, struggle with overuse.</span>
+        </p>
+        <p>
+          <span class="s" data-i="17" data-zh="在最近一次为宣传新片而做的电视采访中，该片讲述一对母女如何应对社交媒体使用问题，演员凯特·温斯莱特谈了她对青少年与社交媒体的看法，而她的担忧正与当下的趋势相印证。">In a recent TV interview to promote a new film about a mother and daughter navigating social media use, actress Kate Winslet expressed her view on teens and social media — and her concern mirrors the trends.</span>
+          <span class="s" data-i="18" data-zh="她说：“我确实觉得社交媒体的世界令父母感到恐惧，因为我们并不真正知道那里有什么。">“I do definitely feel that the world of social media is frightening to parents because we don’t really know what’s there,” she said.</span>
+          <span class="s" data-i="19" data-zh="我们不知道孩子在使用它时会怎么用。">“We don’t know how our children are using it.</span>
+          <span class="s" data-i="20" data-zh="我们不知道它对孩子真正产生了什么影响。”">We don’t know the effects that it’s really having on them.”</span>
+        </p>
+        <p>
+          <span class="s" data-i="21" data-zh="我认为美国政府不应管制社交媒体和青少年的手机使用，但对父母而言，这是一个必须理解并认真对待的重要话题。">I don’t think the US government should regulate social media and teen smartphone use, but it is a vital topic for parents to understand and take seriously.</span>
+          <span class="s" data-i="22" data-zh="不幸的是，如今的父母不仅要担心现实世界中的危险，还要担心那些悄悄潜伏在网络中的危险，以及它们对青少年及其心理健康造成的影响。">Unfortunately, now, parents don’t just have to worry about real-world dangers, but all the ones sneaking online and the effects they have on teenagers and their mental health.</span>
+        </p>
+      <details class="gloss"><summary>重点词 / 表达 14 条</summary><dl>
+        <dt>pose challenges for</dt><dd>给……带来挑战</dd>
+        <dt>explicit content</dt><dd>露骨内容</dd>
+        <dt>alleviate</dt><dd>减轻，缓解</dd>
+        <dt>detrimental</dt><dd>有害的</dd>
+        <dt>inhibit</dt><dd>抑制，妨碍</dd>
+        <dt>interfere with</dt><dd>干扰</dd>
+        <dt>ample</dt><dd>充足的</dd>
+        <dt>isolation</dt><dd>孤立</dd>
+        <dt>faceless communication</dt><dd>匿名交流</dd>
+        <dt>susceptibility</dt><dd>易感性，易受影响</dd>
+        <dt>battle with</dt><dd>与……较劲</dd>
+        <dt>navigate</dt><dd>应对，处理</dd>
+        <dt>regulate</dt><dd>管制，监管</dd>
+        <dt>sneak</dt><dd>潜行，悄悄出现</dd>
+      </dl></details>
+</main>
+<div id="sheet" role="dialog" aria-live="polite">
+  <div class="lbl">译文</div>
+  <div class="txt" id="stxt"></div>
+  <div class="nav"><button id="prev">上一句</button><button id="next" class="sp">下一句</button><button id="close">关闭</button></div>
+</div>
+<script>
+(function(){
+  var cur=-1,S=[].slice.call(document.querySelectorAll('.s'));
+  var sheet=document.getElementById('sheet'),txt=document.getElementById('stxt'),prog=document.getElementById('prog');
+  function open(i){if(i<0||i>=S.length)return;if(cur>=0)S[cur].classList.remove('active');cur=i;S[i].classList.add('active');txt.textContent=S[i].dataset.zh;sheet.classList.add('open');prog.textContent=(i+1)+' / '+S.length;
+    var r=S[i].getBoundingClientRect(); if(r.bottom>window.innerHeight*0.52){window.scrollTo({top:window.scrollY+r.top-window.innerHeight*0.30,behavior:'smooth'});}}
+  function close(){sheet.classList.remove('open');if(cur>=0)S[cur].classList.remove('active');cur=-1;}
+  S.forEach(function(el){el.addEventListener('click',function(){var s=window.getSelection();if(s&&String(s).length>0)return;open(Number(el.dataset.i))})});
+  document.getElementById('prev').onclick=function(){open(cur-1)};
+  document.getElementById('next').onclick=function(){open(cur+1)};
+  document.getElementById('close').onclick=close;
+  document.getElementById('allT').onclick=function(){document.body.classList.toggle('showall');this.classList.toggle('on');this.textContent=document.body.classList.contains('showall')?'隐藏全部译文':'显示全部译文'};
+  var fs=Number(localStorage.getItem('cet6_fs')||18);
+  function setFs(v){fs=Math.min(26,Math.max(15,v));document.documentElement.style.fontSize=fs+'px';localStorage.setItem('cet6_fs',fs)}
+  setFs(fs);
+  document.getElementById('fsUp').onclick=function(){setFs(fs+1)};
+  document.getElementById('fsDown').onclick=function(){setFs(fs-1)};
+  document.addEventListener('click',function(e){if(!sheet.contains(e.target)&&!e.target.classList.contains('s'))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();
+</script>
+</body></html>

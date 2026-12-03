@@ -5,7 +5,7 @@
    {
     "href": "writing/one-page.html",
     "title": "作文一页纸 + 范文",
-    "desc": "三段公式 · 180 词范文 · 自检清单",
+    "desc": "三段公式 · 175 词范文 · 自检清单",
     "badge": "必背"
    }
   ]
@@ -47,6 +47,40 @@
     "title": "Teens and smartphones",
     "desc": "Passage Two（Q51–55）",
     "badge": "23 句"
+   }
+  ]
+ },
+ {
+  "group": "2025 年 12 月 · 第 1 套",
+  "items": [
+   {
+    "href": "reading/2025-12-01-p1.html",
+    "title": "Why we lose friends on the road to success",
+    "desc": "Passage One（Q46–50）",
+    "badge": "26 句"
+   },
+   {
+    "href": "reading/2025-12-01-p2.html",
+    "title": "Truth, equity and King’s legacy",
+    "desc": "Passage Two（Q51–55）",
+    "badge": "24 句"
+   }
+  ]
+ },
+ {
+  "group": "2025 年 12 月 · 第 2 套",
+  "items": [
+   {
+    "href": "reading/2025-12-02-p1.html",
+    "title": "What solidarity really means",
+    "desc": "Passage One（Q46–50）",
+    "badge": "25 句"
+   },
+   {
+    "href": "reading/2025-12-02-p2.html",
+    "title": "When advice is unwelcome",
+    "desc": "Passage Two（Q51–55）",
+    "badge": "18 句"
    }
   ]
  }

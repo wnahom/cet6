@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>When advice is unwelcome</title>
+<style>
+  :root{--bg:#fbf9f4;--fg:#1d1d1f;--muted:#8a8578;--card:#fff;--line:#e6e0d4;--hl:#fff2b8;--accent:#c0392b}
+  @media (prefers-color-scheme: dark){:root{--bg:#14140f;--fg:#e8e4da;--muted:#8f897c;--card:#1e1e18;--line:#33322a;--hl:#4a3f16}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:18px;line-height:1.95;-webkit-text-size-adjust:100%;padding-bottom:40vh}
+  header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-top,0px))}
+  .hrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  h1{font-size:14px;margin:0;font-weight:600}
+  .sub{font-size:12px;color:var(--muted)}
+  .ctrl{display:flex;gap:7px;margin-top:6px;align-items:center;flex-wrap:wrap}
+  button{font:inherit;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+  button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .prog{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  main{max-width:720px;margin:0 auto;padding:22px 20px 40px}
+  p{margin:0 0 1.15em;text-align:left;hyphens:auto;overflow-wrap:break-word}
+  .s{cursor:pointer;border-radius:4px;transition:background .12s;-webkit-tap-highlight-color:transparent}
+  .s:hover{background:color-mix(in srgb,var(--fg) 6%,transparent)}
+  .s.active{background:var(--hl)}
+  .tip{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.65}
+  .gloss{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-size:14.5px}
+  .gloss summary{cursor:pointer;color:var(--muted);font-size:13px}
+  .gloss dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 0}
+  .gloss dt{font-weight:600;white-space:nowrap}
+  .gloss dd{margin:0;color:var(--muted)}
+  #sheet{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.18);padding:14px 20px calc(18px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .22s ease;max-width:760px;margin:0 auto}
+  #sheet.open{transform:translateY(0)}
+  #sheet .lbl{font-size:11.5px;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  #sheet .txt{font-size:16.5px;line-height:1.8;max-height:40vh;overflow:auto}
+  #sheet .nav{display:flex;gap:8px;margin-top:12px}
+  #sheet .nav .sp{flex:1}
+  @media (min-width:800px){#sheet{left:50%;right:auto;transform:translate(-50%,110%);width:760px;border-radius:18px;bottom:18px;border:1px solid var(--line)}#sheet.open{transform:translate(-50%,0)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow"><h1>When advice is unwelcome</h1><span class="sub">2025 年 12 月 · 第 2 套 · Passage Two（Q51–55）</span></div>
+  <div class="ctrl">
+    <button id="fsDown">A-</button><button id="fsUp">A+</button>
+    <button id="allT">显示全部译文</button>
+    <span class="prog" id="prog">0 / 18</span>
+  </div>
+</header>
+<main>
+  <p class="tip">点任意一句 → 底部弹出译文。长按选中单词 → 系统词典。设置会自动记住。</p>
+        <p>
+          <span class="s" data-i="0" data-zh="反复给出不请自来建议的人，可能是出于好意，真心想帮忙。">People who repeatedly give unwanted advice can be well-meaning and genuinely want to help.</span>
+          <span class="s" data-i="1" data-zh="另一些人这么做，则可能是从“能影响他人”这件事中获得自我价值感。">Others might do this out of a sense of self-worth around the ability to influence others.</span>
+          <span class="s" data-i="2" data-zh="一项研究发现，权力欲较强的人比相反倾向的人更爱给别人提建议。">One study found that people with a high tendency to seek power were more likely to give advice than those with an opposite tendency.</span>
+          <span class="s" data-i="3" data-zh="在无私的外表之下，人们之所以急于给你不请自来的建议，可能是因为这让他们觉得自己有力量、能掌控局面。">Under the guise of unselfishness, people may be driven to give you unwanted advice because it makes them feel powerful or in control.</span>
+          <span class="s" data-i="4" data-zh="不过，他们未必完全意识到这种内在驱动。">They may not be fully aware of this drive, however.</span>
+        </p>
+        <p>
+          <span class="s" data-i="5" data-zh="这类人还可能表现出过度的情绪脆弱：很容易被惹恼，而且很久才能平复。">These people may also display a problematic degree of emotional vulnerability, becoming upset very quickly, and taking a long time to calm down.</span>
+          <span class="s" data-i="6" data-zh="有可能他们小时候只有闹得最凶时情绪才被看见、被认可，于是养成了在多数场合都显得过激的应对不适的方式。">It is possible that their emotions were only validated in childhood when they were at their loudest, encouraging them to adopt responses to discomfort that are excessive in most situations.</span>
+          <span class="s" data-i="7" data-zh="当一个人提建议是为了让自己更有力量感时，这种行为背后其实藏着焦虑，而听建议的人往往能察觉到。">When someone is giving advice in order to make themselves feel more powerful, there is underlying anxiety to their behavior that recipients of the advice tend to notice.</span>
+          <span class="s" data-i="8" data-zh="这种时候，你很可能会想狠狠地回击对方、指责他在操控你，但这样做可能适得其反。">It can be tempting in this situation to react harshly to the advice giver and to accuse them of being manipulative, but this approach might produce an undesired result.</span>
+          <span class="s" data-i="9" data-zh="如果提建议这件事正在实实在在地支撑着某人的自我价值感，那么直接拒绝可能被其视为威胁，触发“战或逃”反应，反而让他们更执着于寻求认可，甚至引发更大的冲突。">If the act of giving advice is contributing actively to someone’s feelings of self-worth, an outright rejection may be perceived as a threat, activating their fight-or-flight response, possibly causing them to double down on their validation-seeking behavior, or leading to a larger conflict.</span>
+        </p>
+        <p>
+          <span class="s" data-i="10" data-zh="关键在于认可对方，但不必完全代入。">The key is to validate without over-identifying.</span>
+          <span class="s" data-i="11" data-zh="你可以让他们知道：你听到了、也理解他们的出发点，同时不必接受“没有他们帮忙你就寸步难行”这种可能有害的说法。">You can let them know that you have heard them and appreciate where they are coming from without taking on the potentially damaging narrative that you could not have gotten by without their help.</span>
+          <span class="s" data-i="12" data-zh="你可以说：“谢谢你的建议。这件事我有自己的处理方案，但我很感谢你的视角，会认真考虑。以后需要帮助时，我能再来找你吗？”">You had better say something like, “Thanks for the idea. I have my own plan for handling this, but I really appreciate your perspective and will take it into consideration. Can I let you know when I need help in the future?”</span>
+          <span class="s" data-i="13" data-zh="如果你不擅长委婉地划界限，那就先把自己的情绪调节能力练好。">If you have trouble setting boundaries tactfully, prioritize working on your own ability to self-regulate.</span>
+          <span class="s" data-i="14" data-zh="不断收到不请自来的建议固然让人不舒服，但如果你能以体谅的态度回应，局面往往会平息得快得多。">As uncomfortable as it may make you continuously receiving unwanted advice, if you can respond with compassion, the situation will likely diffuse much faster.</span>
+        </p>
+        <p>
+          <span class="s" data-i="15" data-zh="虽然这通常不是给建议的人的本意，但很多收到不请自来建议的人确实会感到压力、被冒犯，或者单纯觉得烦。">Though it is usually not the intended outcome of giving unsolicited advice, many who receive it often feel stressed, offended, or simply annoyed by unwanted suggestions.</span>
+          <span class="s" data-i="16" data-zh="如果你觉得需要，在这方面设定界限是完全合理的，也能让你获得更多情绪上的安全感。">Setting a boundary in this regard, if you feel you need one, is perfectly reasonable and something that can bring you increased emotional safety.</span>
+          <span class="s" data-i="17" data-zh="划界限时最好把对方行为背后的深层原因考虑进去，这样能避免不必要的冲突和更多压力。">It is best to set boundaries in a way that takes into account the individual’s underlying reasons for doing what they are doing to avoid unnecessary conflict and more stress.</span>
+        </p>
+      <details class="gloss"><summary>重点词 / 表达 14 条</summary><dl>
+        <dt>unwanted advice</dt><dd>不请自来的建议</dd>
+        <dt>well-meaning</dt><dd>好意的</dd>
+        <dt>self-worth</dt><dd>自我价值感</dd>
+        <dt>under the guise of</dt><dd>在……的外表下</dd>
+        <dt>vulnerability</dt><dd>脆弱</dd>
+        <dt>validate</dt><dd>认可，验证</dd>
+        <dt>fight-or-flight response</dt><dd>战或逃反应</dd>
+        <dt>over-identify</dt><dd>过度代入</dd>
+        <dt>tactfully</dt><dd>委婉地，得体地</dd>
+        <dt>self-regulate</dt><dd>自我调节</dd>
+        <dt>diffuse</dt><dd>平息，缓和</dd>
+        <dt>unsolicited</dt><dd>未被要求的，主动提供的</dd>
+        <dt>set boundaries</dt><dd>设定界限</dd>
+        <dt>manipulative</dt><dd>操控性的</dd>
+      </dl></details>
+</main>
+<div id="sheet" role="dialog" aria-live="polite">
+  <div class="lbl">译文</div>
+  <div class="txt" id="stxt"></div>
+  <div class="nav"><button id="prev">上一句</button><button id="next" class="sp">下一句</button><button id="close">关闭</button></div>
+</div>
+<script>
+(function(){
+  var cur=-1,S=[].slice.call(document.querySelectorAll('.s'));
+  var sheet=document.getElementById('sheet'),txt=document.getElementById('stxt'),prog=document.getElementById('prog');
+  function open(i){if(i<0||i>=S.length)return;if(cur>=0)S[cur].classList.remove('active');cur=i;S[i].classList.add('active');txt.textContent=S[i].dataset.zh;sheet.classList.add('open');prog.textContent=(i+1)+' / '+S.length;
+    var r=S[i].getBoundingClientRect(); if(r.bottom>window.innerHeight*0.52){window.scrollTo({top:window.scrollY+r.top-window.innerHeight*0.30,behavior:'smooth'});}}
+  function close(){sheet.classList.remove('open');if(cur>=0)S[cur].classList.remove('active');cur=-1;}
+  S.forEach(function(el){el.addEventListener('click',function(){var s=window.getSelection();if(s&&String(s).length>0)return;open(Number(el.dataset.i))})});
+  document.getElementById('prev').onclick=function(){open(cur-1)};
+  document.getElementById('next').onclick=function(){open(cur+1)};
+  document.getElementById('close').onclick=close;
+  document.getElementById('allT').onclick=function(){document.body.classList.toggle('showall');this.classList.toggle('on');this.textContent=document.body.classList.contains('showall')?'隐藏全部译文':'显示全部译文'};
+  var fs=Number(localStorage.getItem('cet6_fs')||18);
+  function setFs(v){fs=Math.min(26,Math.max(15,v));document.documentElement.style.fontSize=fs+'px';localStorage.setItem('cet6_fs',fs)}
+  setFs(fs);
+  document.getElementById('fsUp').onclick=function(){setFs(fs+1)};
+  document.getElementById('fsDown').onclick=function(){setFs(fs-1)};
+  document.addEventListener('click',function(e){if(!sheet.contains(e.target)&&!e.target.classList.contains('s'))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();
+</script>
+</body></html>
